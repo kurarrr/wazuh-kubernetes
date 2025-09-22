@@ -9,7 +9,7 @@ Deploy a Wazuh cluster with a basic indexer and dashboard stack on Kubernetes.
 
 ## Branches
 
-* `main` branch contains the latest code, be aware of possible bugs on this branch.
+- `main` branch contains the latest code, be aware of possible bugs on this branch.
 
 ## Documentation
 
@@ -97,8 +97,8 @@ Based on the previous work from JPLachance [coveo/wazuh-kubernetes](https://gith
 ## License and copyright
 
 WAZUH
-Copyright (C) 2016, Wazuh Inc.  (License GPLv2)
+Copyright (C) 2016, Wazuh Inc. (License GPLv2)
 
 ## References
 
-* [Wazuh website](http://wazuh.com)
+- [Wazuh website](http://wazuh.com)
